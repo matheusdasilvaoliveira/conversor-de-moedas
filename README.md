@@ -5,13 +5,6 @@ Projeto de um **conversor de moedas**, onde o usuário pode selecionar uma conve
 A ideia do projeto é praticar conceitos básicos de programação, consumo de APIs e organização de código.
 
 
-
-## 🪙 Formato da Conversão
-
-```
-<moedaEntrada> => <moedaSaida>
-```
-
 ---
 
 ## 🧠 Funcionalidades
@@ -36,15 +29,19 @@ A ideia do projeto é praticar conceitos básicos de programação, consumo de A
 
 ---
 
+## 🪙 Formato da Conversão
+
+```
+<moedaEntrada> => <moedaSaida>
+```
+
+---
+
 ## 🔧 Tecnologias utilizadas
 
-> Ajuste essa lista de acordo com o que você estiver usando 👇
-
-- Linguagem: **JavaScript / TypeScript**
-- Ambiente: **Node.js** ou **Frontend Web**
-- API de câmbio:  
-  - [ExchangeRate API]  
-  - ou qualquer outra API pública de taxas de câmbio
+- Linguagem: **Java**
+- Ambiente: **Terminal**
+- API de câmbio: **ExchangeRate API**  
 - Versionamento: **Git & GitHub**
 
 ---
@@ -61,6 +58,7 @@ A ideia do projeto é praticar conceitos básicos de programação, consumo de A
 
 📌 Exemplo:
 
-USD => BRL
+USD → BRL
+
 10 USD → 49.80 BRL
 
