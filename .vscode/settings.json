@@ -2,5 +2,6 @@
     "java.project.referencedLibraries": [
         "lib/**/*.jar",
         "gson-2.13.2.jar",
+        "c:\\Users\\mathe\\Downloads\\gson-2.13.2.jar"
     ]
 }

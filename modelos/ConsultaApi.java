@@ -14,11 +14,11 @@ public class ConsultaApi {
     
     public double consultarMoeda(String siglaMoedaEntrada, String siglaMoedaSaida) throws IOException, InterruptedException {
         String url = baseUrl + siglaMoedaEntrada + "/" + siglaMoedaSaida;
-        String json = chamaApi(url);
         double valorConvertido = 0.0;
 
         try {
-            valorConvertido = Double.parseDouble(transformaJsonEmMoeda(json).conversion_rate());    
+            String json = chamaApi(url);
+            valorConvertido = Double.parseDouble(transformaJsonEmMoeda(json).conversion_rate());
         } catch(NumberFormatException e) {
             e.printStackTrace();
         }
